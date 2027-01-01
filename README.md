@@ -5,6 +5,7 @@
 ### Austria
 
 * [AltaIR Capital](http://www.altair.vc/)
+* [AffiliList](https://www.affililist.com/submit) - Curated directory of 1,000+ verified SaaS, AI, and tech affiliate programs with commission rates and cookie windows.
 
 ### Belgium
 
